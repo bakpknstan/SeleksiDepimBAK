@@ -107,7 +107,7 @@ document.querySelectorAll("img[data-l]").forEach(i=>i.src=LG[i.dataset.l]);
 /* ===== KONFIGURASI ===== */
 const C={API:"https://script.google.com/macros/s/AKfycbyC4JbsfJkIXu8ikDFphIAbKHb_czO63H3j2NAAZpATiAwqLKcVUEfJX_-AKd1TxajI/exec",                                   // isi dengan URL Web App Apps Script
  reg:"pendaftaran",cbt:"cbt",ww:"wawancara"};  // kunci jendela waktu; tanggalnya diatur di tab KONFIGURASI pada Spreadsheet
-const TL=[["10 - 14 Des","Open recruitment (seleksi administrasi)","2026-12-10"],["14 - 16 Des","Perpanjangan pendaftaran","2026-12-14","2026-12-14"],["17 Des","Tes tertulis (CBT)","2026-12-17"],["18 Des","Wawancara (jadwal dipilih di halaman Wawancara)","2026-12-18"],["TBA","Focus Group Discussion (jadwal menyusul)",""],["20 - 23 Des","Pengumuman hasil seleksi","2026-12-20"]];   // elemen ke-4 (opsional) = tanggal mulai ditampilkan
+const TL=[["10 - 14 Des","Open recruitment (seleksi administrasi)","2026-12-10"],["14 - 16 Des","Perpanjangan pendaftaran","2026-12-14","2026-12-14"],["17 Des","Tes tertulis (CBT)","2026-12-17"],["18 Des","Wawancara (jadwal dipilih di halaman Wawancara)","2026-12-18"],["19 Des","Focus Group Discussion (informasi lebih lanjut akan disampaikan kemudian)","2026-12-19"],["20 - 23 Des","Pengumuman hasil seleksi","2026-12-20"]];   // elemen ke-4 (opsional) = tanggal mulai ditampilkan
 const DL=[["Template CV","Template_CV.docx"],["Template Statement of Purpose","Template_Statement_of_Purpose.docx"],["Template Surat Pernyataan","Template_Surat_Pernyataan.docx"]];
 const $=i=>document.getElementById(i),T=s=>new Date(s).getTime(),demo=!C.API;
 if(demo)$("demo").style.display="block";
